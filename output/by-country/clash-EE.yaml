@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  server: render.com
+  port: 2095
+  udp: true
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
   server: 31.58.212.76
   port: 8443
   udp: true
@@ -16,19 +27,7 @@ proxies:
     public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
     short-id: 8c5d1aac44870976
   servername: frames.larchstatic.com
-  client-fingerprint: firefox
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
-  server: 5.1.40.51
-  port: 2083
-  udp: true
-  type: vless
-  uuid: defca4fe-8922-40e6-8544-046b44ad2b4c
-  tls: true
-  servername: onecloudstream.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vless-ws
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

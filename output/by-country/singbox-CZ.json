@@ -4,22 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇮🇩 印尼 (Indonesia) 01 - xiaohe",
-      "server": "104.17.3.81",
-      "server_port": 443,
-      "password": "479a026c-03d0-4bd7-895b-146fc645cc58",
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 01 - xiaohe",
+      "server": "153.76.190.31",
+      "server_port": 2083,
+      "uuid": "d65fb384-5029-4edf-bdc7-0f5960600e3d",
       "tls": {
         "enabled": true,
-        "server_name": "do3.srpcom.cloud",
-        "insecure": true
+        "server_name": "speedtestmark.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/trojanws",
-        "headers": {
-          "Host": "do3.srpcom.cloud"
-        }
+        "path": "/vless-ws"
       }
     },
     {
@@ -27,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 印尼 (Indonesia) 01 - xiaohe"
+        "🇨🇿 捷克 (Czech) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 印尼 (Indonesia) 01 - xiaohe"
+        "🇨🇿 捷克 (Czech) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
