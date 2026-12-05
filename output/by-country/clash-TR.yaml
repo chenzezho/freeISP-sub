@@ -5,12 +5,11 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: 107.181.155.208
-  port: 2089
+  server: 188.132.174.237
+  port: 44309
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  type: vless
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 proxy-groups:
 - name: PROXIES
   type: select
