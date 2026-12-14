@@ -4,23 +4,34 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe",
-      "server": "188.132.174.106",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
+      "type": "trojan",
+      "tag": "🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe",
+      "server": "ddrr2.tube-cat.com",
+      "server_port": 25476,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "tls": {
         "enabled": true,
-        "server_name": "6eceedt.tr2.safetunn.shop",
+        "server_name": "r.KR3.cat.bilibili.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe",
+      "server": "35.212.159.236",
+      "server_port": 59098,
+      "uuid": "d64cd1db-0720-4139-b366-ad6803ae53e3",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.tesla.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-          "short_id": "35743ad235e9b7aa"
+          "public_key": "4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4",
+          "short_id": "c7f3a060"
         }
       }
     },
@@ -29,14 +40,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe"
+        "🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe",
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe"
+        "🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe",
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
