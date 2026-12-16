@@ -1,0 +1,32 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
+  server: 85.10.144.28
+  port: 443
+  udp: true
+  type: vless
+  uuid: ca6a0d30-d355-4c4b-9718-0007eb5f69ab
+  tls: true
+  reality-opts:
+    public-key: CddXI65B988urC0KJuHpUA6xbdEW6IqIpNqp1Y0aRRU
+    short-id: 7607f9298c49f75f
+  servername: cdn7.foldrift.net
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
+rules:
+- MATCH,PROXIES
