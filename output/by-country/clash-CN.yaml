@@ -5,16 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇳 CN 01 - xiaohe
-  server: 39.108.113.127
-  port: 10086
+  server: 27.42.148.3
+  port: 22222
   udp: true
   type: vmess
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
+  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
   alterId: 0
   cipher: auto
-  network: ws
-  ws-opts:
-    path: /
 proxy-groups:
 - name: PROXIES
   type: select
